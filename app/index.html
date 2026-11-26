@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — the Alvarez household budget</title>
+<meta name="description" content="Hearth Ledger: a household budget site for the Alvarez family — income, spending, budgets, savings goals, reports and bills, all working offline from its own files.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231f4d3a'/%3E%3Cpath d='M5 12 12 5l7 7' stroke='%23fffdf7' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M7 11v8h4v-5h2v5h4v-8' stroke='%23fffdf7' stroke-width='2' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fffdf7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>
+      </span>
+      <h1>Hearth Ledger</h1>
+      <span class="sub">the Alvarez household budget</span>
+      <p class="tag">Every dollar has a job: income, spending, budgets, savings goals and bills for one family in Austin, Texas — all of it working, all of it offline.</p>
+    </div>
+    <nav id="main-nav" aria-label="Sections"></nav>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Hearth Ledger</strong> follows a fictional household — Maya and Daniel Alvarez, with Sofia (9) and Leo (6) — through November 2026. The figures are invented for the site, but they add up: every total on every page is computed from the same list of transactions. The site runs entirely offline from its own files, keeps your changes in your browser's local storage, and makes no network requests.</p>
+    <p><button class="mini-btn" id="reset-data" type="button">Reset to the Alvarez family's original data</button></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
